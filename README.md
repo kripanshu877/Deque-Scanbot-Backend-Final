@@ -1,2 +1,1 @@
-
-dequeue-scanbot.vercel.app
+https://dequeue-scanbot.vercel.app/
